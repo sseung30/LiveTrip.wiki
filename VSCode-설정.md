@@ -5,7 +5,7 @@
 
 ## 2. 환경설정
 
- **VSCode** ->  Ctrl + Shift + P (Mac: cmd + Shift + P) -> Preferences: Open Setting(JSON) 클릭
+ **VSCode** ->  Ctrl + Shift + P (Mac: cmd + Shift + P) -> Preferences: Open Setting(JSON) 검색 후 클릭
 
 -> **{ } 하단에 붙여넣기**
 ```json

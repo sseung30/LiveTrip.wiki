@@ -21,7 +21,6 @@
 > 1. import시 별칭 '@'으로 지정된 경로를 가져오는 설정
 > 2. 기본 포매터 prettier로 설정
 > 3. eslint 포맷팅 허용
-> 3. 저장시 prettier 포맷팅 설정
 > 4. 저장시 eslint fix 실행
 > 5. vscode 기본 import 정렬 off
 
